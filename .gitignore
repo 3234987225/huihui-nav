@@ -1,0 +1,8 @@
+# 打包产物和本地脚本不进仓库
+*.zip
+.env
+*.key
+*.pem
+ssh_run.py
+install.sh
+.DS_Store
